@@ -1,0 +1,26 @@
+{
+  "name": "blogger-playwright",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test:bdd": "npx cucumber-js",
+    "test:bdd:auth": "npx cucumber-js --tags \"@auth\"",
+    "test:bdd:blogs": "npx cucumber-js --tags \"@blogs\"",
+    "test:bdd:comments": "npx cucumber-js --tags \"@comments\"",
+    "test:bdd:profile": "npx cucumber-js --tags \"@profile\"",
+    "test:bdd:negative": "npx cucumber-js --tags \"@negative\"",
+    "test:bdd:crud": "npx cucumber-js --tags \"@crud\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@cucumber/cucumber": "^13.0.0",
+    "@playwright/test": "^1.61.1",
+    "@types/node": "^26.1.1",
+    "ts-node": "^10.9.2",
+    "tsx": "^4.23.0",
+    "typescript": "^7.0.2"
+  }
+}
