@@ -1,6 +1,6 @@
 import { When, Then } from '@cucumber/cucumber';
-import { BloggerWorld } from '../support/world';
-import { config } from '../support/config';
+import { BloggerWorld } from '../support/world.js';
+import { config } from '../../support/config.js';
 import { expect } from '@playwright/test';
 
 // ── Profile Fetch ──

@@ -1,5 +1,10 @@
+import { getEnvironmentConfig } from './environments/index.js';
+
+const envConfig = getEnvironmentConfig();
+
 export const config = {
-  baseURL: process.env.BASE_URL || 'http://localhost:8081',
+  baseURL: process.env.API_BASE_URL || envConfig.apiBaseURL,
+  uiBaseURL: process.env.UI_BASE_URL || envConfig.uiBaseURL,
 
   defaultHeaders: {
     'Content-Type': 'application/json',

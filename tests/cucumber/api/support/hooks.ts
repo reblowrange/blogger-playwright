@@ -1,6 +1,6 @@
 import { Before, After } from '@cucumber/cucumber';
-import { BloggerWorld } from './world';
-import { config } from './config';
+import { BloggerWorld } from './world.js';
+import { config } from '../../support/config.js';
 
 Before(async function (this: BloggerWorld) {
   await this.createApiContext();

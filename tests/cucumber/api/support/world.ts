@@ -1,6 +1,6 @@
 import { World, IWorldOptions, setWorldConstructor } from '@cucumber/cucumber';
 import { APIRequestContext, request } from '@playwright/test';
-import { config } from './config';
+import { config } from '../../support/config.js';
 
 export interface ApiResponse {
   status: number;
